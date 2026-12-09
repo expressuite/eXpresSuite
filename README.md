@@ -8,12 +8,12 @@ Para Windows 10 y 11.
 ## Qué incluye
 
 - **QSOeXpres**: libro de guardia.
-  - Control de la radio por CAT (OmniRig).
   - Importación y exportación ADIF.
   - Concursos: importa y exporta ADIF y Cabrillo.
   - Varios logs.
   - Estadísticas.
   - Subida del log a LdA, QRZ y eQSL.
+  - Control de la radio por CAT (opcional, con OmniRig).
 - **QSLeXpres**: diseño y envío de tarjetas QSL por mail.
 - **Panadapter experimental** con receptor RTL-SDR.
 
@@ -47,8 +47,8 @@ Al instalarlo tenés **la versión completa para probar durante 300 QSOs**.
 
 Después pasa a la **versión free, que sigue funcionando sin vencimiento y
 sin límite de QSOs**: cargar, editar y borrar QSOs, importar y exportar
-ADIF, control de la radio por CAT y datos del corresponsal con los
-padrones. Tus QSOs quedan guardados y no perdés nada.
+ADIF, datos del corresponsal con los padrones y control de la radio por
+CAT (opcional). Tus QSOs quedan guardados y no perdés nada.
 
 La **versión full** suma la búsqueda del corresponsal en QRZ, la subida del
 log a LdA, QRZ y eQSL, Estadísticas, QSLeXpres y más. Se obtiene con una clave para tu indicativo:
