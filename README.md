@@ -38,7 +38,7 @@ versión full busca en QRZ con tu cuenta y guarda en tu agenda los datos
 públicos del colega (nombre, ubicación y país), así cada vez tiene más
 datos.
 
-El **mail** del colega, de cualquier país (incluidos Argentina y Uruguay),
+El **mail** del corresponsal, de cualquier país (incluidos Argentina y Uruguay),
 lo podés cargar a mano o, si tenés suscripción XML de QRZ, lo trae solo.
 
 ## Versión de prueba, free y full
