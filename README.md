@@ -51,7 +51,7 @@ ADIF, control de la radio por CAT y datos del corresponsal con los
 padrones. Tus QSOs quedan guardados y no perdés nada.
 
 La **versión full** suma la búsqueda del corresponsal en QRZ, la subida del
-log a LdA, QRZ y eQSL, estadísticas, QSLeXpres y más. Se obtiene con una clave para tu indicativo:
+log a LdA, QRZ y eQSL, Estadísticas, QSLeXpres y más. Se obtiene con una clave para tu indicativo:
 ver [expressuite.com.ar](https://expressuite.com.ar).
 
 ## Descarga
