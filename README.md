@@ -7,30 +7,51 @@ Para Windows 10 y 11.
 
 ## Qué incluye
 
-- **QSOeXpres**: libro de guardia con control de la radio por CAT (OmniRig),
-  importación y exportación ADIF.
+- **QSOeXpres**: libro de guardia.
+  - Control de la radio por CAT (OmniRig).
+  - Importación y exportación ADIF.
+  - Concursos: importa y exporta ADIF y Cabrillo.
+  - Varios logs.
+  - Estadísticas.
+  - Subida del log a LdA, QRZ y eQSL.
 - **QSLeXpres**: diseño y envío de tarjetas QSL por mail.
-- Concursos, varios logs, estadísticas y subida a LdA, QRZ y eQSL.
-- Panadapter experimental con RTL-SDR.
+- **Panadapter experimental** con receptor RTL-SDR.
 
 ### Bases de datos incluidas
 
-- **Padrón de ENACOM** con más de 16.000 indicativos argentinos: completa
-  nombre y localidad al cargar el corresponsal.
+- **Padrones oficiales de Argentina (ENACOM) y Uruguay (URSEC)**, con más de
+  17.000 indicativos.
 - **MasterCheck** con más de 50.000 indicativos: en concursos, sugiere
   indicativos activos mientras escribís.
-- **Libreta de mails** con más de 6.800 colegas: para enviar las QSL por mail.
+- **Libreta de mails** para enviar tus QSL, que crece con tus contactos.
 - **Países y zonas CQ/ITU** de todas las entidades DXCC.
 
-Todas se pueden actualizar: el padrón y los países se actualizan solos,
-el MasterCheck se actualiza a mano desde el programa cuando quieras, y la
-libreta de mails crece con tus propios contactos.
+Todas se pueden actualizar: los padrones y los países se actualizan solos,
+y el MasterCheck se actualiza a mano desde el programa cuando quieras.
 
-## Versión de prueba y versión full
+### Datos del corresponsal
 
-Al instalarlo tenés la versión completa para probar durante 300 QSOs.
-Después sigue funcionando en versión free, con todos tus QSOs guardados.
-La versión full se obtiene con una clave para tu indicativo:
+Al cargar un indicativo, el programa muestra **nombre, provincia y país**.
+Trae cargados los padrones oficiales de **Argentina (ENACOM)** y
+**Uruguay (URSEC)**, y los actualiza solo. Para el resto del mundo, la
+versión full busca en QRZ con tu cuenta y guarda en tu agenda los datos
+públicos del colega (nombre, ubicación y país), así cada vez tiene más
+datos.
+
+El **mail** del colega, de cualquier país (incluidos Argentina y Uruguay),
+lo podés cargar a mano o, si tenés suscripción XML de QRZ, lo trae solo.
+
+## Versión de prueba, free y full
+
+Al instalarlo tenés **la versión completa para probar durante 300 QSOs**.
+
+Después pasa a la **versión free, que sigue funcionando sin vencimiento y
+sin límite de QSOs**: cargar, editar y borrar QSOs, importar y exportar
+ADIF, control de la radio por CAT y datos del corresponsal con los
+padrones. Tus QSOs quedan guardados y no perdés nada.
+
+La **versión full** suma la búsqueda del corresponsal en QRZ, la subida del
+log a LdA, QRZ y eQSL, estadísticas, QSLeXpres y más. Se obtiene con una clave para tu indicativo:
 ver [expressuite.com.ar](https://expressuite.com.ar).
 
 ## Descarga
